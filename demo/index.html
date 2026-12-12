@@ -144,8 +144,10 @@ input.t:focus,select.t:focus,textarea.t:focus{outline:3px solid rgba(208,38,63,.
 .ref{font-weight:800;letter-spacing:.02em}
 .infobox{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:14px;color:#475066;margin:0 0 18px}
 .prose h2{font-size:20px;margin:26px 0 6px}.prose p,.prose li{color:#3b4456;font-size:15px}
+.orginfo{display:grid;grid-template-columns:max-content 1fr;gap:10px 24px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;margin:10px 0 0;box-shadow:0 10px 30px rgba(15,23,42,.05)}.orginfo dt{color:var(--muted);font-size:15px}.orginfo dd{margin:0;font-weight:600;font-size:15px}
+@media (max-width:400px){.orginfo{grid-template-columns:1fr;gap:2px}.orginfo dd{margin-bottom:8px}}
 footer{position:relative;z-index:1;text-align:center;color:var(--muted);font-size:13px;padding:14px 20px 24px}
-footer a{color:var(--muted)}
+footer a{color:var(--muted);white-space:nowrap}
 @media (max-width:820px){.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
 @media (max-width:640px){.actions .btn{width:100%}nav a.l{display:none}header{padding:14px 16px}main{padding:4px 16px 32px}.checkform{flex-direction:column;align-items:stretch;padding:8px}.checkform input{font-size:17px;padding:12px 10px}.checkform .btn{width:100%}.hero{padding-top:14px}.scorecard .num{font-size:48px}}
 @media (prefers-reduced-motion:reduce){.btn{transition:none}html{scroll-behavior:auto}}
@@ -302,9 +304,25 @@ footer a{color:var(--muted)}
       <div class="actions"><a class="btn btn-primary" href="#/bezwaar">Bezwaar maken</a></div>
     </div>
   </section>
+  <!-- OVER ONS -->
+  <section class="view" data-view="over-ons" hidden aria-labelledby="aboutTitle">
+    <div class="formwrap prose">
+      <a class="back" href="#/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Terug</a>
+      <h1 id="aboutTitle">Over ons</h1>
+      <p class="sub">Scammer.nl is de scamcheck van Nederland.</p>
+      <h2>Wat is Scammer.nl?</h2>
+      <p>Met Scammer.nl check je gratis en onafhankelijk personen, webshops, websites, telefoonnummers, e-mailadressen en IBANs, vóórdat je betaalt. Zo zie je snel of anderen al meldingen hebben gedaan.</p>
+      <h2>Organisatie</h2>
+      <dl class="orginfo">
+        <dt>Bedrijf</dt><dd>Beptak Industries</dd>
+        <dt>Hoofdkantoor</dt><dd>Wit-Rusland</dd>
+        <dt>CEO</dt><dd>Dmitry Yalanov</dd>
+      </dl>
+    </div>
+  </section>
 </main>
 
-<footer>Demo met fictieve data · <a href="#/privacy">Privacy</a> · <a href="#/bezwaar">Bezwaar maken</a></footer>
+<footer>Demo met fictieve data · <a href="#/over-ons">Over ons</a> · <a href="#/privacy">Privacy</a> · <a href="#/bezwaar">Bezwaar maken</a></footer>
 
 <script>
 (function () {
@@ -618,6 +636,8 @@ footer a{color:var(--muted)}
       window.scrollTo(0, 0); document.title = "Bezwaar maken – Scammer.nl demo";
     } else if (p === "privacy") {
       show("privacy"); window.scrollTo(0, 0); document.title = "Privacy – Scammer.nl demo";
+    } else if (p === "over-ons") {
+      show("over-ons"); window.scrollTo(0, 0); document.title = "Over ons – Scammer.nl demo";
     } else {
       show("home"); document.title = "Scammer.nl demo – De scamcheck van Nederland";
       if (p === "hoe-werkt-het" || p === "faq") { var el = $(p === "faq" ? "#faq" : "#hoe"); setTimeout(function () { el.scrollIntoView(); }, 0); }
