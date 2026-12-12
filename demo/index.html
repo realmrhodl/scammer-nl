@@ -3,16 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Scammer.nl demo – De scamcheck van Nederland</title>
-<meta name="description" content="Probeer de demo van Scammer.nl: check een persoon, webshop, website, telefoonnummer, e-mailadres of IBAN op scams. Fictieve data, geen echte meldingen.">
+<title>Scammer.nl – De scamcheck van Nederland</title>
+<meta name="description" content="Twijfel je over een persoon, webshop, website, telefoonnummer, e-mailadres of IBAN? Check bij Scammer.nl of het een scam is. De scamcheck van Nederland.">
 <meta name="robots" content="noindex,follow">
 <meta name="theme-color" content="#f6f7f9">
-
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="scammer.nl">
 <meta property="og:locale" content="nl_NL">
-<meta property="og:title" content="Scammer.nl demo – De scamcheck van Nederland">
-<meta property="og:description" content="Probeer de demo van Scammer.nl: check een persoon, webshop, website, telefoonnummer, e-mailadres of IBAN op scams. Fictieve data, geen echte meldingen.">
+<meta property="og:title" content="Scammer.nl – De scamcheck van Nederland">
+<meta property="og:description" content="Twijfel je over een persoon, webshop, website, telefoonnummer, e-mailadres of IBAN? Check bij Scammer.nl of het een scam is. De scamcheck van Nederland.">
 <meta property="og:url" content="https://realmrhodl.github.io/scammer-nl/demo/">
 <meta property="og:image" content="https://realmrhodl.github.io/scammer-nl/og.png">
 <meta property="og:image:secure_url" content="https://realmrhodl.github.io/scammer-nl/og.png">
@@ -21,11 +20,10 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="scammer.nl – De scamcheck van Nederland. Check personen, webshops, nummers en IBANs op scams.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Scammer.nl demo – De scamcheck van Nederland">
-<meta name="twitter:description" content="Probeer de demo van Scammer.nl: check een persoon, webshop, website, telefoonnummer, e-mailadres of IBAN op scams. Fictieve data, geen echte meldingen.">
+<meta name="twitter:title" content="Scammer.nl – De scamcheck van Nederland">
+<meta name="twitter:description" content="Twijfel je over een persoon, webshop, website, telefoonnummer, e-mailadres of IBAN? Check bij Scammer.nl of het een scam is. De scamcheck van Nederland.">
 <meta name="twitter:image" content="https://realmrhodl.github.io/scammer-nl/og.png">
 <meta name="twitter:image:alt" content="scammer.nl – De scamcheck van Nederland. Check personen, webshops, nummers en IBANs op scams.">
-
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -52,7 +50,6 @@ nav a.l:hover{color:var(--ink);background:#fff}
 main{flex:1;position:relative;z-index:1;width:100%;max-width:1080px;margin:0 auto;padding:8px 20px 40px}
 .pill{font-size:13px;font-weight:600;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;display:inline-flex;gap:8px;align-items:center}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(22,163,74,.15)}
-.demo{background:#fff6d6;border:1px solid #f0dc8a;color:#7a5d00;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;border-radius:999px;padding:3px 9px;display:inline-block}
 .view[hidden]{display:none}
 [tabindex="-1"]:focus{outline:none}
 /* hero */
@@ -73,7 +70,6 @@ h3{font-size:17px;margin:0 0 4px;letter-spacing:-.01em}
 .chip:hover{border-color:#d3d7de}
 .chip[aria-current="true"]{border-color:var(--accent);background:#fff5f6;color:#9b1c30}
 .chip svg{flex:none}
-.tryhint{font-size:13px;color:var(--muted);margin:14px 0 0}
 .err{color:var(--high);font-size:14px;margin:10px 0 0;font-weight:600}
 /* sections */
 .sec{max-width:880px;margin:56px auto 0}
@@ -167,12 +163,11 @@ footer a{color:var(--muted);white-space:nowrap}
     <a class="btn btn-ghost btn-sm" href="#/melding" id="navReport">Melding maken</a>
   </nav>
 </header>
-
 <main id="main" tabindex="-1">
   <!-- HOME -->
   <section class="view" data-view="home" aria-labelledby="homeTitle">
     <div class="hero">
-      <span class="pill"><span class="dot"></span>Demo · fictieve data</span>
+      <span class="pill"><span class="dot"></span>Scamcheck · Nederland</span>
       <h1 id="homeTitle">De <span>scamcheck</span><br>van Nederland.</h1>
       <p class="lead">Check personen, webshops, websites, telefoonnummers, e&#8209;mails en IBANs vóórdat je betaalt.</p>
       <form class="checkform" id="checkForm" role="search" novalidate>
@@ -181,10 +176,8 @@ footer a{color:var(--muted);white-space:nowrap}
         <button class="btn btn-primary" type="submit">Check</button>
       </form>
       <p class="detect" id="detect" aria-live="polite"></p>
-      <div class="chips" id="chips" role="group" aria-label="Soort check, klik voor een voorbeeld"></div>
-      <p class="tryhint">Klik een soort voor een fictief voorbeeld. Alle meldingen in deze demo zijn verzonnen.</p>
+      <div class="chips" id="chips" role="group" aria-label="Soort check"></div>
     </div>
-
     <div class="sec" id="hoe">
       <h2>Hoe werkt het</h2>
       <p class="sub">Drie stappen, geen account nodig.</p>
@@ -198,7 +191,6 @@ footer a{color:var(--muted);white-space:nowrap}
         <a class="btn btn-primary btn-sm" href="#/melding">Melding maken</a>
       </div>
     </div>
-
     <div class="sec" id="faq">
       <h2>Veelgestelde vragen</h2>
       <p class="sub">Kort en duidelijk.</p>
@@ -207,22 +199,19 @@ footer a{color:var(--muted);white-space:nowrap}
       <details class="faq"><summary>Noemen jullie mensen scammers?</summary><p>Nee. Bij personen tonen we alleen meldingen van gebruikers, duidelijk gemarkeerd als niet geverifieerd. We stellen nooit als feit dat iemand een oplichter is en tonen geen adressen of andere privégegevens.</p></details>
       <details class="faq"><summary>Ik sta op de lijst en ben het er niet mee eens. Wat nu?</summary><p>Je kunt <a href="#/bezwaar">bezwaar maken</a>. Zolang we je bezwaar beoordelen, verbergen we de vermelding.</p></details>
       <details class="faq"><summary>Wat moet ik doen als ik al heb betaald?</summary><p>Neem direct contact op met je bank, bewaar alle berichten en bonnen en doe aangifte bij de politie. Meld het ook bij de Fraudehelpdesk. Daarna kun je hier een <a href="#/melding">melding maken</a> voor anderen.</p></details>
-      <details class="faq"><summary>Welke gegevens bewaren jullie?</summary><p>In deze demo niets: er wordt niets opgeslagen of verstuurd. Lees meer op de <a href="#/privacy">privacypagina</a>.</p></details>
+      <details class="faq"><summary>Welke gegevens bewaren jullie?</summary><p>We bewaren alleen wat nodig is om de site te laten werken en om meldingen en bezwaren te behandelen. We verkopen je gegevens niet. Lees meer op de <a href="#/privacy">privacypagina</a>.</p></details>
     </div>
   </section>
-
   <!-- RESULT -->
   <section class="view" data-view="check" hidden aria-labelledby="resTitle">
     <a class="back" href="#/" id="backLink"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Nieuwe check</a>
     <div id="result" aria-live="polite"></div>
   </section>
-
   <!-- REPORT -->
   <section class="view" data-view="melding" hidden aria-labelledby="repTitle">
     <div class="formwrap">
       <a class="back" href="#/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Terug</a>
       <div id="repFormBox">
-        <span class="demo">Demo</span>
         <h1 id="repTitle">Melding maken</h1>
         <p class="sub">Heb je iets meegemaakt? Vertel kort wat er gebeurde, dan kunnen anderen gewaarschuwd worden. Je melding wordt gecontroleerd voordat die zichtbaar is.</p>
         <form id="repForm" novalidate>
@@ -246,18 +235,16 @@ footer a{color:var(--muted);white-space:nowrap}
         <div class="tick"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
         <h2>Bedankt voor je melding</h2>
         <p>Referentie: <span class="ref" id="repRef"></span></p>
-        <p style="color:var(--muted)">Een moderator controleert je melding voordat die zichtbaar wordt. Dit is een demo: er is niets verstuurd of opgeslagen.</p>
+        <p style="color:var(--muted)">Een moderator controleert je melding voordat die zichtbaar wordt.</p>
         <div class="actions" style="justify-content:center"><a class="btn btn-primary" href="#/">Nog een check doen</a></div>
       </div>
     </div>
   </section>
-
   <!-- BEZWAAR -->
   <section class="view" data-view="bezwaar" hidden aria-labelledby="bezTitle">
     <div class="formwrap">
       <a class="back" href="#/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Terug</a>
       <div id="bezFormBox">
-        <span class="demo">Demo</span>
         <h1 id="bezTitle">Bezwaar maken</h1>
         <p class="sub">Sta je in onze lijst en ben je het er niet mee eens? Of gaat een melding over iemand anders dan jij? Laat het ons weten. Dat kost niets.</p>
         <div class="infobox">Zolang we je bezwaar beoordelen, verbergen we de vermelding. Je krijgt binnen een maand antwoord. Stuur geen kopie van je identiteitsbewijs mee.</div>
@@ -287,17 +274,15 @@ footer a{color:var(--muted);white-space:nowrap}
       </div>
     </div>
   </section>
-
   <!-- PRIVACY -->
   <section class="view" data-view="privacy" hidden aria-labelledby="privTitle">
     <div class="formwrap prose">
       <a class="back" href="#/"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>Terug</a>
-      <span class="demo">Demo · concept</span>
       <h1 id="privTitle">Privacy</h1>
-      <p class="sub">Een korte uitleg voor deze demo. De definitieve privacyverklaring volgt vóór de lancering.</p>
-      <h2>Wat we in de demo doen</h2>
-      <p>Wat je invult, blijft in je eigen browser. Er wordt niets naar een server gestuurd en niets bewaard. Alle meldingen, namen en nummers die je ziet zijn verzonnen.</p>
-      <h2>Wat we bij de echte site gaan doen</h2>
+      <p class="sub">Zo gaan we om met gegevens op Scammer.nl.</p>
+      <h2>Welke gegevens we verwerken</h2>
+      <p>Je hebt geen account nodig om te checken. Als je een melding of bezwaar maakt, gebruiken we de gegevens die je invult alleen om je melding of bezwaar te behandelen en, als je een e&#8209;mailadres achterlaat, om je terug te koppelen. Je e&#8209;mailadres is nooit zichtbaar voor anderen.</p>
+      <h2>Hoe we met meldingen omgaan</h2>
       <ul><li>Alleen meldingen van gebruikers tonen, duidelijk gemarkeerd als niet geverifieerd.</li><li>Geen adressen of andere gevoelige gegevens van personen tonen.</li><li>Meldingen eerst controleren en niet langer bewaren dan nodig.</li></ul>
       <h2>Jouw rechten</h2>
       <p>Sta je in onze lijst? Dan kun je ons vragen om inzage, correctie of verwijdering, en kun je bezwaar maken tegen de vermelding.</p>
@@ -321,30 +306,25 @@ footer a{color:var(--muted);white-space:nowrap}
     </div>
   </section>
 </main>
-
-<footer>Demo met fictieve data · <a href="#/over-ons">Over ons</a> · <a href="#/privacy">Privacy</a> · <a href="#/bezwaar">Bezwaar maken</a></footer>
-
+<footer>Scammer.nl · <a href="#/over-ons">Over ons</a> · <a href="#/privacy">Privacy</a> · <a href="#/bezwaar">Bezwaar maken</a></footer>
 <script>
 (function () {
   "use strict";
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
-
   /* ---------- types ---------- */
   var TYPES = {
     person: { label: "Persoon", ex: "Pieter Voorbeeld", icon: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>' },
     url:    { label: "Webshop of website", ex: "goedkope-sneakers-outlet.example", icon: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>' },
     phone:  { label: "Telefoonnummer", ex: "06 00000000", icon: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>' },
     email:  { label: "E-mailadres", ex: "helpdesk@bank-verificatie.example", icon: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>' },
-    iban:   { label: "IBAN", ex: "NL93 DEMO 0123 4567 89", icon: '<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/>' }
+    iban:   { label: "IBAN", ex: "NL64 XXXX 0123 4567 89", icon: '<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/>' }
   };
   var ORDER = ["person", "url", "phone", "email", "iban"];
   function ico(t) { return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + TYPES[t].icon + '</svg>'; }
-
   var TLDS = "nl com net org eu be de fr uk co io me app info biz shop store online site xyz top click live vip icu buzz cfd sbs club website tech shopping page link support example".split(" ");
   var IBAN_LEN = { NL: 18, BE: 16, DE: 22, FR: 27, ES: 24, IT: 27, GB: 22, LT: 20, LU: 20, IE: 22, PT: 25, AT: 20, CH: 21, PL: 28, CY: 28, MT: 31, LV: 21, EE: 20, FI: 18, SE: 24, DK: 18, NO: 15 };
-
   function ibanValid(s) {
     s = s.replace(/\s+/g, "").toUpperCase();
     if (!/^[A-Z]{2}\d{2}[A-Z0-9]{8,30}$/.test(s)) return false;
@@ -379,11 +359,10 @@ footer a{color:var(--muted);white-space:nowrap}
     if (type === "phone") { var d = s.replace(/\D/g, ""); if (d.indexOf("0031") === 0) d = "0" + d.slice(4); else if (d.indexOf("31") === 0 && s.indexOf("+") === 0) d = "0" + d.slice(2); return d; }
     if (type === "iban") return s.replace(/\s+/g, "").toUpperCase();
     if (type === "email") return s.toLowerCase();
-    return s.toLowerCase().replace(/\(demo\)/g, "").replace(/^@/, "").replace(/\s+/g, " ").trim();
+    return s.toLowerCase().replace(/^@/, "").replace(/\s+/g, " ").trim();
   }
-
-  /* ---------- fictieve demodata (alles verzonnen) ---------- */
-  var DEMO = [
+  /* ---------- vermeldingen met meldingen ---------- */
+  var LISTINGS = [
     { type: "person", key: "pieter voorbeeld", extra: [
         { lvl: "warn", t: "3 meldingen van gebruikers", d: "Alle drie gaan over uitblijvende levering na een betaling. Niet geverifieerd." },
         { lvl: "info", t: "Betrokkene heeft nog niet gereageerd", d: "Staat hier iemand ten onrechte? Dan kan diegene bezwaar maken." }],
@@ -391,11 +370,11 @@ footer a{color:var(--muted);white-space:nowrap}
         { d: "14 nov 2026", t: "Ik heb tickets besteld en betaald, maar na twee weken niets ontvangen. Berichten bleven onbeantwoord." },
         { d: "29 okt 2026", t: "Betaald voor een tweedehands telefoon. Het pakket is nooit aangekomen." },
         { d: "02 okt 2026", t: "Na betaling niets meer van deze verkoper gehoord. Ik heb geen bewijs van verzending gekregen." }] },
-    { type: "person", key: "demo_verkoper", extra: [
+    { type: "person", key: "snelle_verkoper", extra: [
         { lvl: "info", t: "1 melding van een gebruiker", d: "Eén niet-geverifieerde melding. Eén melding zegt weinig." }],
       reports: [{ d: "21 nov 2026", t: "De verkoper vroeg om vooraf te betalen via een betaallink buiten het platform." }] },
     { type: "url", key: "goedkope-sneakers-outlet.example", extra: [
-        { lvl: "high", t: "Geen bedrijfsgegevens gevonden", d: "Geen KvK-nummer, adres of contactgegevens op de site (demo-gegevens)." },
+        { lvl: "high", t: "Geen bedrijfsgegevens gevonden", d: "Geen KvK-nummer, adres of contactgegevens op de site." },
         { lvl: "warn", t: "Kortingen van 70% of meer", d: "Zeer hoge kortingen op bekende merken komen vaak voor bij nepwebshops." }],
       reports: [
         { d: "10 dec 2026", t: "Schoenen besteld, bevestiging gehad, daarna nooit meer iets gehoord. Mailtjes komen terug." },
@@ -412,26 +391,22 @@ footer a{color:var(--muted);white-space:nowrap}
       reports: [
         { d: "06 dec 2026", t: "Mail met de tekst dat mijn rekening geblokkeerd wordt. De link ging naar een nagemaakte inlogpagina." },
         { d: "30 nov 2026", t: "Zelfde afzender, andere tekst, steeds met een link naar een inlogpagina." }] },
-    { type: "iban", key: "NL93DEMO0123456789", extra: [
-        { lvl: "warn", t: "Onbekende bankcode", d: "De code DEMO hoort bij geen bestaande bank. Dit is een fictief IBAN voor de demo." }],
+    { type: "iban", key: "NL64XXXX0123456789", extra: [],
       reports: [
         { d: "09 dec 2026", t: "Na een advertentie werd gevraagd te betalen naar dit rekeningnummer. Het product is nooit geleverd." },
         { d: "02 dec 2026", t: "Een ‘verkoper’ stuurde dit IBAN en wilde niet via een betaalprovider werken." }] }
   ];
-  function demoFor(type, n) { for (var i = 0; i < DEMO.length; i++) if (DEMO[i].type === type && DEMO[i].key.toLowerCase() === n.toLowerCase()) return DEMO[i]; return null; }
-
-  /* ---------- bezwaar-status (alleen deze sessie) ---------- */
+  function listingFor(type, n) { for (var i = 0; i < LISTINGS.length; i++) if (LISTINGS[i].type === type && LISTINGS[i].key.toLowerCase() === n.toLowerCase()) return LISTINGS[i]; return null; }
+  /* ---------- bezwaar-status ---------- */
   function hiddenList() { try { return JSON.parse(sessionStorage.getItem("sn_hidden") || "[]"); } catch (e) { return []; } }
   function hideValue(n) { try { var l = hiddenList(); if (l.indexOf(n) === -1) l.push(n); sessionStorage.setItem("sn_hidden", JSON.stringify(l)); } catch (e) {} }
   function isHidden(n) { return hiddenList().indexOf(n) !== -1; }
-
   /* ---------- analyse ---------- */
   var BRANDS = { "bol.com": 1, "postnl.nl": 1, "dhl.com": 1, "ing.nl": 1, "rabobank.nl": 1, "abnamro.nl": 1, "belastingdienst.nl": 1, "marktplaats.nl": 1, "ziggo.nl": 1, "kpn.com": 1, "coolblue.nl": 1, "tikkie.me": 1 };
   var BRANDWORDS = ["bol", "postnl", "dhl", "rabobank", "abnamro", "belastingdienst", "marktplaats", "ziggo", "kpn", "coolblue", "tikkie", "ideal", "bunq", "paypal", "amazon", "apple"];
   var KEYWORDS = ["korting", "sale", "outlet", "uitverkoop", "discount", "cheap", "goedkoop", "gratis", "winactie", "official", "support", "login", "secure", "verify", "verificatie", "veilig", "helpdesk", "bank", "belasting", "refund", "claim"];
   var RISKY_TLD = ["xyz", "top", "click", "icu", "buzz", "cfd", "sbs", "vip", "live", "site", "online", "shop", "store", "club"];
   var FREE_MAIL = ["gmail.com", "outlook.com", "hotmail.com", "hotmail.nl", "yahoo.com", "live.nl", "proton.me", "protonmail.com", "icloud.com", "ziggo.nl", "kpnmail.nl"];
-
   function domainFlags(host, fl) {
     var labels = host.split("."), reg = labels.slice(-2).join("."), sld = labels.length > 1 ? labels[labels.length - 2] : host, tld = tldOf(host);
     if (BRANDS[reg]) { fl.push({ lvl: "ok", t: "Officieel adres van een bekend merk", d: reg + " staat in onze lijst met officiële adressen." }); return; }
@@ -447,9 +422,8 @@ footer a{color:var(--muted);white-space:nowrap}
     if (labels.length >= 4) fl.push({ lvl: "warn", t: "Veel onderdelen in het adres", d: "Een lang adres met veel punten kan een echt merk nabootsen." });
     if (host.length > 35) fl.push({ lvl: "warn", t: "Opvallend lang adres", d: "Lange adressen komen vaker voor bij nepsites." });
   }
-
   function analyze(type, raw) {
-    var n = norm(type, raw), fl = [], tips = [], title = String(raw).trim(), sub = "", d = demoFor(type, n), reports = [], hidden = false, scoreable = true;
+    var n = norm(type, raw), fl = [], tips = [], title = String(raw).trim(), sub = "", d = listingFor(type, n), reports = [], hidden = false, scoreable = true;
     if (isHidden(n) && d) { hidden = true; }
     if (type === "url") {
       var typed = String(raw).trim();
@@ -457,7 +431,7 @@ footer a{color:var(--muted);white-space:nowrap}
       else if (/^https:\/\//i.test(typed)) fl.push({ lvl: "ok", t: "Beveiligde verbinding (https)", d: "Dat is gebruikelijk en zegt niets over betrouwbaarheid." });
       domainFlags(n, fl);
       title = n; sub = "Webshop of website";
-      fl.push({ lvl: "info", t: "Niet gecontroleerd in de demo", d: "Leeftijd van de domeinnaam, KvK-inschrijving en reviews worden in deze demo niet opgehaald." });
+      fl.push({ lvl: "info", t: "Let ook zelf op", d: "Controleer zelf de leeftijd van de domeinnaam, de KvK-inschrijving en reviews van andere klanten." });
       tips = ["Zoek de bedrijfsnaam en het KvK-nummer op en vergelijk die met de site.", "Betaal bij een webshop die je niet kent liever met een methode waarbij je geld terug kunt vragen.", "Let op prijzen die te mooi zijn om waar te zijn en op een timer die je opjaagt.", "Zoek zelf de officiële site op in plaats van een link uit een bericht te volgen."];
     } else if (type === "email") {
       var at = n.split("@"), dom = at[1] || "", loc = at[0] || "";
@@ -467,7 +441,7 @@ footer a{color:var(--muted);white-space:nowrap}
         if (/(helpdesk|support|klantenservice|service|bank|admin|fraude|beveiliging|noreply)/.test(loc)) fl.push({ lvl: "warn", t: "Zakelijke afzender via een gratis adres", d: "Banken en webshops mailen vanaf hun eigen domein." });
       } else domainFlags(dom, fl);
       if ((loc.match(/\d/g) || []).length >= 5) fl.push({ lvl: "warn", t: "Veel cijfers in het adres", d: "Automatisch aangemaakte adressen bevatten vaak veel cijfers." });
-      fl.push({ lvl: "info", t: "Niet gecontroleerd in de demo", d: "Of het adres in lekken voorkomt of echt bestaat, wordt hier niet opgezocht." });
+      fl.push({ lvl: "info", t: "Kijk naar de afzender", d: "Of een adres echt bestaat, zie je aan hoe de afzender zich gedraagt: een echte organisatie vraagt nooit om je wachtwoord of codes." });
       tips = ["Klik niet op links in een mail die haast maakt of dreigt met blokkering.", "Ga naar de officiële site via je eigen bladwijzer of app.", "Controleer het volledige afzenderadres, niet alleen de weergegeven naam.", "Geef nooit inlogcodes of bevestigingscodes door."];
     } else if (type === "phone") {
       var dg = n; title = String(raw).trim(); sub = "Telefoonnummer";
@@ -476,7 +450,7 @@ footer a{color:var(--muted);white-space:nowrap}
       else if (/^0[1-5789]\d{8}$/.test(dg)) fl.push({ lvl: "info", t: "Nederlands vast nummer", d: "Het netnummer laat de regio zien, niet wie er belt." });
       else if (/^\+/.test(title) && title.replace(/\D/g, "").indexOf("31") !== 0) fl.push({ lvl: "warn", t: "Buitenlands nummer", d: "Bel nooit terug naar een onbekend buitenlands nummer. Dat kan duur zijn." });
       else if (dg.length < 10 || dg.length > 11) fl.push({ lvl: "warn", t: "Ongebruikelijk aantal cijfers", d: "Een Nederlands nummer heeft meestal 10 cijfers." });
-      fl.push({ lvl: "info", t: "Niet gecontroleerd in de demo", d: "Of het nummer is vervalst of nep wordt weergegeven, kunnen we niet zien." });
+      fl.push({ lvl: "info", t: "Nummer kan vervalst zijn", d: "Of het nummer is vervalst of nep wordt weergegeven, kunnen we niet zien." });
       tips = ["Een echte bank vraagt nooit om je pas, pincode of codes uit je app.", "Hang op en bel zelf terug via het nummer op de achterkant van je pas.", "Laat je niet opjagen. Echte organisaties geven je tijd.", "Installeer nooit software op verzoek van een beller."];
     } else if (type === "iban") {
       var iv = ibanValid(n), cc = n.slice(0, 2);
@@ -507,9 +481,8 @@ footer a{color:var(--muted);white-space:nowrap}
     var base = type === "person" ? 12 : 6;
     var score = Math.max(4, Math.min(92, base + pts + Math.min(24, reports.length * 8)));
     if (type === "person" && reports.length === 0) scoreable = false;
-    return { type: type, n: n, title: title, sub: sub, flags: fl, reports: hidden ? [] : reports, tips: tips, score: score, scoreable: scoreable && !hidden, hidden: hidden, isDemo: !!d };
+    return { type: type, n: n, title: title, sub: sub, flags: fl, reports: hidden ? [] : reports, tips: tips, score: score, scoreable: scoreable && !hidden, hidden: hidden };
   }
-
   var FLAG_ICON = {
     high: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b42318" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l10 18H2L12 3z"/><path d="M12 10v5M12 18.2v.1"/></svg>',
     warn: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a15c00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5M12 16v.1"/></svg>',
@@ -517,12 +490,11 @@ footer a{color:var(--muted);white-space:nowrap}
     info: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5b6475" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8v.1"/></svg>'
   };
   var FLAG_WORD = { high: "Rode vlag", warn: "Let op", ok: "In orde", info: "Goed om te weten" };
-
   function renderResult(a, raw) {
-    var h = '<div class="rhead"><h1 id="resTitle">' + esc(a.title) + '</h1><span class="typ">' + esc(a.sub) + '</span>' + (a.isDemo ? '<span class="demo">Demo</span>' : '') + '</div>';
+    var h = '<div class="rhead"><h1 id="resTitle">' + esc(a.title) + '</h1><span class="typ">' + esc(a.sub) + '</span></div>';
     if (a.hidden) {
       h += '<div class="hiddenbox"><h2 style="margin:0 0 6px;font-size:20px">Vermelding verborgen</h2><p style="margin:0;color:#475066">Voor deze vermelding is bezwaar gemaakt. Zolang we het bezwaar beoordelen, tonen we geen meldingen en geen score.</p></div>';
-      h += '<p class="disc">Demo met fictieve data. Een score is indicatief, geen bewijs.</p>';
+      h += '<p class="disc">Een score is indicatief, geen bewijs.</p>';
       return h;
     }
     h += '<div class="grid"><div class="stack">';
@@ -536,7 +508,7 @@ footer a{color:var(--muted);white-space:nowrap}
         + '<p class="note">Gebaseerd op ' + sigN + (sigN === 1 ? ' signaal' : ' signalen') + ' en ' + a.reports.length + (a.reports.length === 1 ? ' melding' : ' meldingen') + ' van gebruikers. Een lage score betekent niet dat iets veilig is.</p></div>';
     } else {
       h += '<div class="card scorecard"><span class="lbl none">Geen score</span><h2 style="font-size:20px;margin:0 0 6px">Geen meldingen gevonden</h2><div class="ind">indicatief, geen bewijs</div>'
-        + '<p class="note">Er zijn in deze demo geen meldingen van gebruikers over deze naam. Dat betekent niet dat het veilig is: het kan ook gewoon nog niet gemeld zijn. We geven bij personen alleen een score als er meldingen zijn.</p></div>';
+        + '<p class="note">Er zijn geen meldingen van gebruikers over deze naam. Dat betekent niet dat het veilig is: het kan ook gewoon nog niet gemeld zijn. We geven bij personen alleen een score als er meldingen zijn.</p></div>';
     }
     h += '<div class="card"><h2>Tips om veilig te blijven</h2><ul class="tips">' + a.tips.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + '</ul></div></div>';
     h += '<div class="stack"><div class="card"><h2>' + (a.type === "person" ? "Signalen" : "Rode vlaggen en signalen") + '</h2><ul class="flags">' + a.flags.map(function (f) {
@@ -545,17 +517,16 @@ footer a{color:var(--muted);white-space:nowrap}
     h += '<div class="card"><h2>Meldingen van gebruikers</h2>';
     if (a.reports.length) {
       h += '<div class="reports">' + a.reports.map(function (r) {
-        return '<div class="rep"><div class="meta"><span class="tag">Demo</span><span class="tag">Niet geverifieerd</span><span>Anonieme melder · ' + esc(r.d) + '</span></div><p>“' + esc(r.t) + '”</p></div>';
+        return '<div class="rep"><div class="meta"><span class="tag">Niet geverifieerd</span><span>Anonieme melder · ' + esc(r.d) + '</span></div><p>“' + esc(r.t) + '”</p></div>';
       }).join("") + '</div>';
     } else h += '<p style="margin:0;color:#475066">Nog geen meldingen. Heb jij hier iets mee meegemaakt? Dan helpt jouw melding anderen.</p>';
     var q = encodeURIComponent(a.type === "url" ? a.n : a.title);
     h += '<div class="actions"><a class="btn btn-primary btn-sm" href="#/melding?q=' + q + '">Melding maken</a>'
       + '<a class="btn btn-ghost btn-sm" href="#/bezwaar?q=' + q + '">Sta je hier ten onrechte tussen? Bezwaar maken</a></div></div>';
     h += '</div></div>';
-    h += '<p class="disc">Indicatief, geen bewijs. Gebaseerd op het ingevoerde gegeven en niet-geverifieerde meldingen van gebruikers' + (a.isDemo ? '. Demo met fictieve data' : '') + '. Bezwaar is altijd mogelijk.</p>';
+    h += '<p class="disc">Indicatief, geen bewijs. Gebaseerd op het ingevoerde gegeven en niet-geverifieerde meldingen van gebruikers. Bezwaar is altijd mogelijk.</p>';
     return h;
   }
-
   /* ---------- home ---------- */
   var q = $("#q"), detect = $("#detect"), chipsEl = $("#chips");
   chipsEl.innerHTML = ORDER.map(function (t) { return '<button type="button" class="chip" data-t="' + t + '">' + ico(t) + esc(TYPES[t].label) + '</button>'; }).join("");
@@ -577,7 +548,6 @@ footer a{color:var(--muted);white-space:nowrap}
     if (!t) { var p = document.createElement("p"); p.className = "err"; p.setAttribute("role", "alert"); p.textContent = v ? "Dit herkennen we niet. Probeer een naam, website, telefoonnummer, e-mailadres of IBAN." : "Vul eerst iets in om te checken."; $("#checkForm").insertAdjacentElement("afterend", p); q.focus(); return; }
     location.hash = "#/check?q=" + encodeURIComponent(v);
   });
-
   /* ---------- formulieren ---------- */
   function setErr(input, errEl, on) { if (input) input.classList.toggle("invalid", on); errEl.classList.toggle("on", on); if (input) input.setAttribute("aria-invalid", on ? "true" : "false"); }
   function ref(p) { return p + "-" + (4100 + Math.floor(Math.random() * 5800)); }
@@ -599,15 +569,14 @@ footer a{color:var(--muted);white-space:nowrap}
     setErr(v, $("#bValE"), e1); setErr(t, $("#bTxtE"), e2); setErr(m, $("#bMailE"), e3); setErr(ok, $("#bOkE"), e4);
     bad = e1 ? v : e2 ? t : e3 ? m : e4 ? ok : null;
     if (bad) { bad.focus(); return; }
-    var typ = detectType(v.value), n = typ ? norm(typ, v.value) : "", match = typ && demoFor(typ, n);
+    var typ = detectType(v.value), n = typ ? norm(typ, v.value) : "", match = typ && listingFor(typ, n);
     if (match) hideValue(n);
     $("#bezRef").textContent = ref("B");
-    $("#bezDoneTxt").textContent = match ? "De vermelding is verborgen zolang we je bezwaar beoordelen. Je kunt dat in deze demo zien door de naam opnieuw te checken. We reageren binnen een maand." : "We beoordelen je bezwaar en reageren binnen een maand. Dit is een demo: er is niets verstuurd of opgeslagen.";
+    $("#bezDoneTxt").textContent = match ? "De vermelding is verborgen zolang we je bezwaar beoordelen. Je kunt dat controleren door de naam opnieuw te checken. We reageren binnen een maand." : "We beoordelen je bezwaar en reageren binnen een maand.";
     $("#bezFormBox").hidden = true; $("#bezDone").hidden = false; $("#bezDone").focus();
   });
   ["rVal", "rTxt", "rMail", "bVal", "bTxt", "bMail"].forEach(function (id) { var el = $("#" + id); el.addEventListener("input", function () { var er = $("#" + id + "E"); if (er) setErr(el, er, false); }); });
   ["rOk", "bOk"].forEach(function (id) { $("#" + id).addEventListener("change", function () { setErr(null, $("#" + id + "E"), false); }); });
-
   /* ---------- router ---------- */
   function parse() {
     var raw = (location.hash || "").replace(/^#/, ""), qs = "", i = raw.indexOf("?");
@@ -623,23 +592,23 @@ footer a{color:var(--muted);white-space:nowrap}
       if (!t) { location.replace("#/"); return; }
       show("check"); $("#result").innerHTML = renderResult(analyze(t, r.q), r.q);
       window.scrollTo(0, 0); var h1 = $("#resTitle"); if (h1) { h1.setAttribute("tabindex", "-1"); h1.focus({ preventScroll: true }); }
-      document.title = "Resultaat – Scammer.nl demo";
+      document.title = "Resultaat – Scammer.nl";
     } else if (p === "melding") {
       show("melding"); $("#repFormBox").hidden = false; $("#repDone").hidden = true; $("#repForm").reset();
       $$(".ferr").forEach(function (x) { x.classList.remove("on"); }); $$(".invalid").forEach(function (x) { x.classList.remove("invalid"); });
       if (r.q) { $("#rVal").value = r.q; var tt = detectType(r.q); $("#rType").textContent = tt ? "Herkend als: " + TYPES[tt].label : "Je e\u2011mailadres is nooit zichtbaar voor anderen."; } else $("#rType").textContent = "Je e\u2011mailadres is nooit zichtbaar voor anderen.";
-      window.scrollTo(0, 0); document.title = "Melding maken – Scammer.nl demo";
+      window.scrollTo(0, 0); document.title = "Melding maken – Scammer.nl";
     } else if (p === "bezwaar") {
       show("bezwaar"); $("#bezFormBox").hidden = false; $("#bezDone").hidden = true; $("#bezForm").reset();
       $$(".ferr").forEach(function (x) { x.classList.remove("on"); }); $$(".invalid").forEach(function (x) { x.classList.remove("invalid"); });
       if (r.q) $("#bVal").value = r.q;
-      window.scrollTo(0, 0); document.title = "Bezwaar maken – Scammer.nl demo";
+      window.scrollTo(0, 0); document.title = "Bezwaar maken – Scammer.nl";
     } else if (p === "privacy") {
-      show("privacy"); window.scrollTo(0, 0); document.title = "Privacy – Scammer.nl demo";
+      show("privacy"); window.scrollTo(0, 0); document.title = "Privacy – Scammer.nl";
     } else if (p === "over-ons") {
-      show("over-ons"); window.scrollTo(0, 0); document.title = "Over ons – Scammer.nl demo";
+      show("over-ons"); window.scrollTo(0, 0); document.title = "Over ons – Scammer.nl";
     } else {
-      show("home"); document.title = "Scammer.nl demo – De scamcheck van Nederland";
+      show("home"); document.title = "Scammer.nl – De scamcheck van Nederland";
       if (p === "hoe-werkt-het" || p === "faq") { var el = $(p === "faq" ? "#faq" : "#hoe"); setTimeout(function () { el.scrollIntoView(); }, 0); }
       else window.scrollTo(0, 0);
     }
